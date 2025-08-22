@@ -51,13 +51,13 @@ function SignIn() {
             </div>
           </div>
           {/*Right Side*/}{" "}
-          <div className="flux w-full lg:w-1/2 p-8 pt-5 rounded-s-2xl bg-gray-100  border-gray-300 border-2 ">
+          <div className=" w-full lg:w-1/2 p-8 pt-5 rounded-s-2xl bg-gray-100  border-gray-300 border-2 ">
             <div className="flex gap-2 w-40 h-10 ">
               <img src="./top.png" alt="" className="" />
               <img src="./month.jpg" alt="" />
             </div>
             <div
-              className="mt-5 mb-8 rounded-s-2xl bg-gray-200 h-100 w-148  outline-2 outline-offset-6  outline-gray-300 border-gray-800 "
+              className="mt-5 mb-8 rounded-2xl bg-gray-200 h-100 w-full  lg-w-148  outline-2 outline-offset-6  outline-gray-300 border-gray-800 "
               style={{ backgroundImage: "url('./banner.jpg')" }}
             ></div>
             <div className="flex text-xs gap-3 mt-10">
