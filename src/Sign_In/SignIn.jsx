@@ -23,9 +23,9 @@ function SignIn() {
                   Countinue with google
                 </button>
                 {/* Line*/}
-                <div className="flex items-center my-4 gap-3 mt-6 ">
+                <div className="flex items-center my-4 gap-1 mt-6 ">
                   <div className="flex-grow border-t border-gray-300"></div>
-                  <span className="text-gray-400 text-xl">or</span>
+                  <span className="text-gray-400 text-sm">or</span>
                   <div className="flex-grow border-t border-gray-300"></div>
                 </div>
                 <button className="flex  justify-center gap-2 w-full border border-gray-400 font-semibold text-sm rounded-lg cursor-pointer py-1">
