@@ -18,8 +18,8 @@ function SignIn() {
                 </p>
               </div>
               <div className="justify-center items-center mt-15 ">
-                <button className="flex  justify-center gap-2 w-full bg-black text-white font-bold text-md rounded-lg cursor-pointer py-1">
-                  <img src="./google.png" alt="google" className="w-5 h-5" />
+                <button className="flex  justify-center gap-2 w-full bg-black text-white font-semibold text-sm rounded-lg cursor-pointer py-1">
+                  <img src="./google.png" alt="google" className="w-3 h-3 mt-1" />
                   Countinue with google
                 </button>
                 {/* Line*/}
@@ -28,7 +28,7 @@ function SignIn() {
                   <span className="text-gray-400 text-xl">or</span>
                   <div className="flex-grow border-t border-gray-300"></div>
                 </div>
-                <button className="flex  justify-center gap-2 w-full border border-gray-400 font-bold text-md rounded-lg cursor-pointer py-1">
+                <button className="flex  justify-center gap-2 w-full border border-gray-400 font-semibold text-sm rounded-lg cursor-pointer py-1">
                   Countinue with Email
                 </button>
                 <div className="flex justify-center text-sm text-gray-400 font-semibold  py-3">
@@ -52,13 +52,13 @@ function SignIn() {
           </div>
           {/*Right Side*/}{" "}
           <div className=" w-full lg:w-1/2 p-8 pt-5 rounded-s-2xl bg-gray-100  border-gray-300 border-2 ">
-            <div className="flex gap-2 w-40 h-10 ">
-              <img src="./top.png" alt="" className="" />
-              <img src="./month.jpg" alt="" />
+            <div className="flex mb-4 mt-4 ">
+              <img src="./top.png" alt="" className="w-25 h-10" />
+              <img src="./month.png" alt="" className="w-40 h-20 -mt-5 " />
             </div>
             <div
-              className="mt-5 mb-8 rounded-2xl bg-gray-200 h-100 w-full  lg-w-148  outline-2 outline-offset-6  outline-gray-300 border-gray-800 "
-              style={{ backgroundImage: "url('./banner.jpg')" }}
+              className="mb-8 rounded-2xl bg-gray-200 h-100 w-full  lg-w-148  outline-2 outline-offset-6  outline-gray-300 border-gray-800 bg-cover bg-center"
+              style={{ backgroundImage: "url('./placeholder-1.png')" }}
             ></div>
             <div className="flex text-xs gap-3 mt-10">
               <div>
