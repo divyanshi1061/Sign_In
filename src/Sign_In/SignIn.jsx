@@ -1,29 +1,32 @@
 import React from "react";
+import { LuFolderKanban } from "react-icons/lu";
+import { IoPerson } from "react-icons/io5";
+import { FiCheckSquare } from "react-icons/fi";
 
 function SignIn() {
   return (
     <div className=" flex items-center min-h-screen justify-center  ">
-      <div className="container bg-gray-50 mx-auto py-4 px-4 border border-gray-300 rounded-2xl   ">
+      <div className="container bg-gray-50 mx-auto py-4 px-4 border border-gray-300 rounded-2xl my-8  ">
         <div className="flex flex-col lg:flex-row -mr-4">
           {/*Left Side*/}
           <div className=" w-full lg:w-1/2 p-12 ">
             <div className="ml-20 mr-20 mt-5">
               <div>
-                <h1 className="font-bold text-2xl py-5">
+                <h1 className="font-bold text-xl py-2">
                   Create your account today
                 </h1>
-                <p className="text-md text-gray-700 ">
+                <p className="text-sm text-gray-700 ">
                   Basic plan for personal use. Premium plans for terms and
                   businesses.
                 </p>
               </div>
               <div className="justify-center items-center mt-15 ">
                 <button className="flex  justify-center gap-2 w-full bg-black text-white font-semibold text-sm rounded-lg cursor-pointer py-1">
-                  <img src="./google.png" alt="google" className="w-3 h-3 mt-1" />
+                  <img src="./google.png" alt="google" className="w-3 h-3 " />
                   Countinue with google
                 </button>
                 {/* Line*/}
-                <div className="flex items-center my-4 gap-1 mt-6 ">
+                <div className="flex items-center my-4 gap-1  ">
                   <div className="flex-grow border-t border-gray-300"></div>
                   <span className="text-gray-400 text-sm">or</span>
                   <div className="flex-grow border-t border-gray-300"></div>
@@ -57,21 +60,25 @@ function SignIn() {
               <img src="./month.png" alt="" className="w-40 h-20 -mt-5 " />
             </div>
             <div
-              className="mb-8 rounded-2xl bg-gray-200 h-90 w-full  lg-w-148  outline-2 outline-offset-6  outline-gray-300 border-gray-800 bg-cover bg-center"
+              className="mb-8 rounded-2xl bg-gray-200 h-80 w-full  lg-w-148  outline-2 outline-offset-6  outline-gray-300 border-gray-800 bg-cover bg-center"
               style={{ backgroundImage: "url('./placeholder-1.png')" }}
             ></div>
-            <div className="flex text-xs gap-3 mt-10">
+            <div className="flex text-xs gap-3 mt-9">
               <div>
+                <div><LuFolderKanban className="mb-1"/></div>
+
                 <p className="font-bold ">Oraganize your workspace</p>
                 <p className="text-gray-700 mt-1">Keep all your work organised in one centralized dashboard</p>
               </div>
               <div>
+                <div><FiCheckSquare className="mb-1"/></div>
                 <p className="font-bold">Track tasks and deadlines</p>
                 <p className="text-gray-700 mt-1">
                   Set priorities and monitor progress across all your projects
                 </p>
               </div>
               <div>
+                <div><IoPerson className="mb-1"/></div>
                 <p className="font-semibold">Collaborate with your team</p>
                 <p className="text-gray-700 mt-1">
                   Share documents and comunicate with teammates at real time
