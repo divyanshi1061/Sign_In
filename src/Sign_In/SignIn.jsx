@@ -57,7 +57,7 @@ function SignIn() {
               <img src="./month.png" alt="" className="w-40 h-20 -mt-5 " />
             </div>
             <div
-              className="mb-8 rounded-2xl bg-gray-200 h-100 w-full  lg-w-148  outline-2 outline-offset-6  outline-gray-300 border-gray-800 bg-cover bg-center"
+              className="mb-8 rounded-2xl bg-gray-200 h-90 w-full  lg-w-148  outline-2 outline-offset-6  outline-gray-300 border-gray-800 bg-cover bg-center"
               style={{ backgroundImage: "url('./placeholder-1.png')" }}
             ></div>
             <div className="flex text-xs gap-3 mt-10">
