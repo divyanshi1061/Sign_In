@@ -2,8 +2,11 @@ import React from "react";
 import { LuFolderKanban } from "react-icons/lu";
 import { IoPerson } from "react-icons/io5";
 import { FiCheckSquare } from "react-icons/fi";
+import { useState } from "react";
 
 function SignIn() {
+  const [isLogin, setIsLogin] = useState(true);
+
   return (
     <div className=" flex items-center min-h-screen justify-center  ">
       <div className="container bg-gray-50 mx-auto py-4 px-4 border border-gray-300 rounded-2xl my-8  ">
@@ -13,7 +16,7 @@ function SignIn() {
             <div className="ml-20 mr-20 mt-5">
               <div>
                 <h1 className="font-bold text-xl py-2">
-                  Create your account today
+                  {isLogin ?  "Create an Account":"Welcome Back" }
                 </h1>
                 <p className="text-sm text-gray-700 ">
                   Basic plan for personal use. Premium plans for terms and
@@ -42,8 +45,11 @@ function SignIn() {
               </div>
               <p className="mt-30">
                 <p className="text-gray-500 text-xs py-1">
-                  Already a user?<span className="font-semibold"> Log in</span>
-                </p>
+                   {isLogin ? "Already have account ?" : "Don't have account ?"}
+                  <span
+                    onClick={() => setIsLogin(!isLogin)}>
+                 <span className="font-semibold"> {isLogin ? "Login":"Sign Up"}</span>
+                </span></p>
 
                 <p className="text-xs text-gray-500">
                   By continuing,you agree to our{" "}
